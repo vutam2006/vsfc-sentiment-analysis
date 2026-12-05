@@ -182,8 +182,6 @@ vsfc-sentiment-analysis/
     ├── fig_sentiment_dist.png
     ├── fig_length_hist.png
     ├── fig_length_by_sentiment.png
-    ├── preprocess_log.md
-    ├── ml_baseline_log.md
     ├── ml_test_metrics.csv
     ├── fig_cm_ml_best_test.png
     ├── bilstm_test_metrics.csv
